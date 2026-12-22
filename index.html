@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcf6e9">
+  <title>Pioneer DataWorks | Web Development, Data Science &amp; Games</title>
+  <meta name="description" content="Pioneer DataWorks is Joshua Burnard’s independent software studio in San Diego. Explore custom websites, data analysis, dashboards, and original games.">
+  <link rel="icon" href="assets/mill-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/roboto-slab-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap head">
+      <a class="brand" href="#top" aria-label="Pioneer DataWorks home">
+        <img src="assets/mill-mark.svg" width="56" height="49" alt="">
+        Pioneer DataWorks
+      </a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" hidden>
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="platform" href="https://www.pioneerdataworks.com/login" aria-label="Platform — log in, register, or try the demo">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          Platform
+        </a>
+        <a href="#contact" class="button small">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <img class="landscape" src="assets/mill.webp" alt="" width="1921" height="819" fetchpriority="high">
+      <div class="wrap intro">
+        <h1 id="headline">Websites, data<br><span>&amp;</span> games.</h1>
+        <p>An independent software studio led by Joshua Burnard in San Diego, California.</p>
+        <a class="button" href="#work">Explore our work</a>
+      </div>
+    </section>
+    <section id="services" aria-labelledby="services-heading">
+      <h2 class="sr-only" id="services-heading">Services</h2>
+      <div class="wrap services">
+        <article>
+          <img src="assets/web.svg" width="76" height="68" alt="">
+          <h3>Web Development</h3>
+          <p>Responsive websites and custom web apps, from business landing pages to interactive maps and internal tools.</p>
+        </article>
+        <article>
+          <img src="assets/data.svg" width="76" height="68" alt="">
+          <h3>Data Science</h3>
+          <p>Data cleanup, statistical analysis, and interactive dashboards that help teams spot trends and investigate changes.</p>
+        </article>
+        <article>
+          <img src="assets/games.svg" width="76" height="68" alt="">
+          <h3>Game Development</h3>
+          <p>Original strategy and simulation games, with a focus on how a player’s choices shape the world over time.</p>
+        </article>
+      </div>
+    </section>
+    <section id="work" class="work" aria-labelledby="work-heading">
+      <div class="wrap projects">
+        <div class="art" aria-hidden="true">
+          <img src="assets/work.webp" width="887" height="1774" alt="" loading="lazy" decoding="async">
+        </div>
+        <div class="work-text">
+          <h2 id="work-heading">Selected work</h2>
+          <div class="project-list">
+            <details open>
+              <summary>Presearch Maps &amp; Calculator</summary>
+              <div class="story">
+                <p>At Presearch, Joshua built Maps and updated the Calculator. People could look up a location or solve an equation directly from their search results.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Pioneer Dashboard Engine</summary>
+              <div class="story">
+                <p>Joshua built a reusable framework for interactive dashboards with Python, Flask, Dash, and Plotly. One dashboard shows operators when a scheduled job stalls.</p>
+                <p>Visit the <a href="https://www.pioneerdataworks.com/login">Pioneer DataWorks platform</a> to log in, create an account, or try the dashboard demo.</p>
+              </div>
+            </details>
+            <details>
+              <summary>Supersonic Tycoon</summary>
+              <div class="story">
+                <p>A bigger plane carries more passengers, but can you fill the seats? In this airline management game, players will weigh the cost of each aircraft against demand on each route. Supersonic Tycoon is in development.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <div class="wrap bio">
+        <div>
+          <h2 id="about-heading">About the studio</h2>
+          <p>I’m Joshua Burnard, the developer behind Pioneer DataWorks. As Presearch’s first data scientist, I started its analytics practice and built the Python and SQL pipelines behind its reporting dashboards. I’ve also taught computer science and digital arts at Mendocino College.</p>
+          <p>Today I take on select web and data projects alongside my own games and mobile apps.</p>
+        </div>
+        <div id="contact">
+          <h2>Get in touch</h2>
+          <p>Have a project in mind? Tell me what you’re working on and where you could use a hand.</p>
+          <div class="email">
+            <a href="mailto:contact@thedatapioneer.com">contact@thedatapioneer.com</a>
+            <button class="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>
+            </button>
+            <span role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap baseline">
+      <span>© 2026 Pioneer DataWorks</span>
+      <div class="profiles">
+        <a href="https://github.com/TheDataPioneer">GitHub</a>
+        <a href="https://www.linkedin.com/in/thedatapioneer">LinkedIn</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

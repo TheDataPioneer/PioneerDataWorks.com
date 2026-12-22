@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 76" fill="none">
+  <title>Pioneer DataWorks</title>
+  <defs><clipPath id="bank"><path d="M0 0H88V47 C70 42 66 56 42 48 S13 44 0 50Z"/></clipPath></defs>
+  <g clip-path="url(#bank)">
+    <circle cx="45" cy="43" r="36" fill="#fdf6e8" stroke="#184a3b" stroke-width="5"/>
+    <path d="M45 6v9M26 11l5 8M13 25l8 4M77 25l-8 4M64 11l-5 8" stroke="#184a3b" stroke-width="4.3"/>
+    <circle cx="50" cy="29" r="10" fill="#e19a3c"/>
+    <path d="M2 48 33 18 54 40 64 29 86 50v14H2z" fill="#184a3b"/>
+    <path d="M33 25 17 43 32 34 35 37 37 33 46 39ZM64 35 55 45 64 40 70 44Z" fill="#fdf6e8"/>
+  </g>
+  <g fill="#26687a">
+    <path d="M3 55Q20 43 42 52T85 51Q71 68 43 59T3 55"/>
+    <path d="M11 63Q23 54 43 62T77 62Q61 77 40 68T11 63"/>
+  </g>
+</svg>

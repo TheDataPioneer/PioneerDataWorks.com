@@ -1,0 +1,10 @@
+# Browser bookmarks on the landing site. Account forms and APIs stay on www.
+/platform   https://www.pioneerdataworks.com/login      302
+/platform/  https://www.pioneerdataworks.com/login      302
+/login      https://www.pioneerdataworks.com/login      302
+/login/     https://www.pioneerdataworks.com/login      302
+/register   https://www.pioneerdataworks.com/register   302
+/register/  https://www.pioneerdataworks.com/register   302
+/dash/*     https://www.pioneerdataworks.com/dash/:splat 302
+/pde/*      https://www.pioneerdataworks.com/pde/:splat  302
+/apps/*     https://www.pioneerdataworks.com/apps/:splat 302
